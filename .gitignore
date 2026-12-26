@@ -1,0 +1,8 @@
+# maxiwolf36/dotfiles
+*.bak
+*.swp
+*.log
+coverage/
+.pytest_cache/
+.DS_Store
+*.local
